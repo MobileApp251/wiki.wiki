@@ -28,7 +28,7 @@
 
 ![User flow diagam](https://drive.google.com/uc?export=view&id=124oK07BiGl2UBP4BCc9dlDaH_-wTExzH)
 <p align="center">
-  <em>Picture: User flow diagam/em>
+  <em>Picture: User flow diagam</em>
 </p>
 
 - Show how typical users will interact with these features step-by-step.
