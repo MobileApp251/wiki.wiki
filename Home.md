@@ -14,9 +14,11 @@
 
 # 3. Business Canvas
 
-- Present your Business Model Canvas clearly (use a diagram or table).
-
-- Highlight your unique value proposition compared to existing products.
+![Bussiness Canvas](https://drive.google.com/file/d/17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs/view?usp=drive_link)
+<p align="center">
+  <em>Picture: Bussiness Model Canvas</em>
+</p>
+Business Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
 
 # 4. MVP Features
 ### Overview
