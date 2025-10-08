@@ -1,1 +1,0 @@
-[Next Section →](https://github.com/MobileApp251/wiki/Planning)
