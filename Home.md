@@ -41,7 +41,7 @@ With these improvements, our app provides a **simple, effective, and student-fri
 <p align="center">
   <em>Picture: BMC Diagram</em>
 </p>
-usiness Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
+Business Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
 
 # 4. MVP Features
 ### Overview
