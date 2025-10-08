@@ -1,6 +1,6 @@
 # 1. Project Overview
 
-- Project Name: CloneJira
+- Project Name: **CloneJira**
 - Slogan: "No deadlines missed" - "Không deadline nào bị bỏ lại phía sau"
 - Purpose: This mobile application aims to manage projects and assignments by enabling teams to plan, track, and collaborate on tasks. The goal is to improve productivity, enhance communication, provide clear visibility into project progress through an intuitive and accessible mobile platform, and also decrease the ratio of missing deadlines.
 
@@ -44,6 +44,7 @@ With these improvements, our app provides a **simple, effective, and student-fri
 Business Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines and collaborate with teammates in a visual and convenient way.
 
 # 4. MVP Features
+
 ### Overview
 To ensure the CloneJira mobile app launches with meaningful value for users, our team has identified two core MVP features:
 - Project Management
