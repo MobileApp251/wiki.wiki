@@ -1,4 +1,5 @@
 # Milestones
+View milestone [here](https://github.com/MobileApp251/wiki/milestones)
 ## 1. 📖 Documentation
 Establish the foundation for your Mobile App Development project by setting up a GitHub Organization for your team, creating a well-structured wiki to host all project documentation, and conducting initial research and planning activities.  
 This early stage ensures your team develops good practices for collaboration, documentation, and project tracking throughout the course.  
@@ -30,4 +31,5 @@ For a full breakdown of features and tasks, click [here](https://github.com/Mobi
 *Note: Milestone timelines are subject to change based on the team’s actual development plan.*
 
 # Detail of works
+The team applies the Scrum Agile approach, organizing work into sprints and managing progress through the project backlog and milestones.  
 For more details, please refer to the [Project Backlog](https://github.com/orgs/MobileApp251/projects/2).
