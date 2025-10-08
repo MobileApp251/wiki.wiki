@@ -76,4 +76,4 @@ Together, these two features balance core functionality and user experience: the
   <em>Picture: User flow diagam</em>
 </p>
 
-- Show how typical users will interact with these features step-by-step.
+The below User Flow Diagram illustrates the flows of MVP Features of team's system: Project Management & Collaboration, Deadline Settings & Notification.
