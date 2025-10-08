@@ -14,7 +14,7 @@
 
 # 3. Business Canvas
 
-![Bussiness Canvas](https://drive.google.com/file/d/17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs/view?usp=drive_link)
+![BMC Diagram](https://drive.google.com/uc?id=17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs)
 <p align="center">
   <em>Picture: Bussiness Model Canvas</em>
 </p>
