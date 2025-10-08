@@ -39,7 +39,7 @@ With these improvements, our app provides a **simple, effective, and student-fri
 
 ![BMC Diagram](https://drive.google.com/uc?id=17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs)
 <p align="center">
-  <em>Picture: BMC Diagram</em>
+  <em>Picture: Bussiness Model Canvas</em>
 </p>
 Business Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
 
