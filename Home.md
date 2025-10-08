@@ -19,10 +19,29 @@
 - Highlight your unique value proposition compared to existing products.
 
 # 4. MVP Features
+### Overview
+To ensure the CloneJira mobile app launches with meaningful value for users, our team has identified two core MVP features:
+- Project Management
+- Deadline Notification
+These two feature capture the essence of a work management tool and provide users with a complete basic workflow from day one.
 
-- Identify and justify the Minimum Viable Product (MVP) features.
+### MVP Feature Details
+| **Feature** | **Description** | **Key Functions** | **User Value** | **Technical Considerations** |
+|--------------|-----------------|-------------------|----------------|------------------------------|
+| **Project Management** | Enables users to create, edit, and track projects and related tasks. | • Create new projects with name, description, and timeline.<br>• Add and assign tasks with priority and status (To Do / In Progress / In Reviewing / Done / Reject).<br>• View overall progress in Kanban or List view. | • Core structure of the system.<br>• Helps users organize and visualize work clearly.<br>• Fundamental for Jira-like functionality. | • Requires data modeling for projects, tasks, and statuses.<br>• UI/UX for Kanban and list views.<br>• Backend API integration for synchronization. |
+| **Deadline Notification** | Sends reminders before task or project deadlines. | • Customizable reminder time (e.g., 1 hour, 1 day, 3 days before due).<br>• Push notifications on mobile devices.<br>• Manage preferences in settings. | • Prevents missed deadlines.<br>• Personalizes experience and boosts productivity.<br>• Increases engagement via proactive alerts. | • Implement time-based triggers.<br>• Integrate with mobile notification APIs.<br>• Store user preferences for flexible reminders. |
 
-- Use the Impact-Effort Matrix to prioritize and explain why these features are critical for the first release.
+### Impact–Effort Matrix
+![Impact Effort Matrix](https://drive.google.com/uc?export=view&id=1m9upMokV-MXN2Hk5GUT9TeXUJjtJ-qYY)
+<p align="center">
+  <em>Picture: Impact Effort Matrix</em>
+</p>
+
+Project Management is placed in the High Impact – High Effort quadrant. This feature is the core functionality of the CloneJira Application, allow user to create, assign, track projects and tasks. It delivers high value because it is the main action of user to interact with the system. However, building this feature requires effort on design, backend logic, database management and complecxity UX/UI. Beacause of these reasons, Project Management feature is High Impact – High Effort.
+
+Deadline Notification is placed in the High Impact – Low Effort quadrant. This feature provides automatic reminders or push notifications to alerts users about upcoming deadlines. It may be simple to implement but it improves user engagement and task completion rates.
+
+Together, these two features balance core functionality and user experience: the Project Management module builds the backbone of the application, while the Deadline Notification feature ensures users remain active and productive within it.
 
 # 5. User Flows
 
