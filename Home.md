@@ -1,10 +1,8 @@
 # 1. Project Overview
 
-- Project Name
-
-- Slogan
-
-- A short statement describing the purpose and goals of your mobile app project.
+Project Name: CloneJira
+Slogan: "No deadlines missed" - "Không deadline nào bị bỏ lại phía sau"
+Purpose: This mobile application aims to manage projects and assignments by enabling teams to plan, track, and collaborate on tasks. The goal is to improve productivity, enhance communication, provide clear visibility into project progress through an intuitive and accessible mobile platform, and also decrease the ratio of missing deadlines.
 
 # 2. Market Research
 
@@ -39,9 +37,11 @@ With these improvements, our app provides a **simple, effective, and student-fri
 
 # 3. Business Canvas
 
-- Present your Business Model Canvas clearly (use a diagram or table).
-
-- Highlight your unique value proposition compared to existing products.
+![BMC Diagram](https://drive.google.com/uc?id=17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs)
+<p align="center">
+  <em>Picture: BMC Diagram</em>
+</p>
+usiness Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
 
 # 4. MVP Features
 ### Overview
