@@ -1,8 +1,8 @@
 # 1. Project Overview
 
-Project Name: CloneJira
-Slogan: "No deadlines missed" - "Không deadline nào bị bỏ lại phía sau"
-Purpose: This mobile application aims to manage projects and assignments by enabling teams to plan, track, and collaborate on tasks. The goal is to improve productivity, enhance communication, provide clear visibility into project progress through an intuitive and accessible mobile platform, and also decrease the ratio of missing deadlines.
+- Project Name: CloneJira
+- Slogan: "No deadlines missed" - "Không deadline nào bị bỏ lại phía sau"
+- Purpose: This mobile application aims to manage projects and assignments by enabling teams to plan, track, and collaborate on tasks. The goal is to improve productivity, enhance communication, provide clear visibility into project progress through an intuitive and accessible mobile platform, and also decrease the ratio of missing deadlines.
 
 # 2. Market Research
 
