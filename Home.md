@@ -77,3 +77,5 @@ Together, these two features balance core functionality and user experience: the
 </p>
 
 The below User Flow Diagram illustrates the flows of MVP Features of team's system: Project Management & Collaboration, Deadline Settings & Notification.
+
+[Next Section →](https://github.com/MobileApp251/wiki/wiki/Planning)
