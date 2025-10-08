@@ -6,19 +6,42 @@
 
 - A short statement describing the purpose and goals of your mobile app project.
 
-# 2.Market Research
+# 2. Market Research
 
-- Research at least 5 similar products currently available in the market.
+### Existing Project Management Applications
 
-- Summarize insights and emphasize what gaps or opportunities your solution addresses.
+Below are five similar project management applications currently available on the market:
+
+| **Application** | **Key Features** | **Notes** |
+|------------------|------------------|-----------|
+| **Trello** | - Based on the **Kanban** method, allowing users to create boards to organize work.<br>- Each board contains multiple lists and cards to manage tasks.<br>- Supports **drag-and-drop** to track progress.<br>- Integrates **comments**, **file attachments**, and **checklists**. | - User-friendly and intuitive.<br>- Lacks strong notification features — users must track deadlines manually.<br>- Not ideal for complex, multi-step projects. |
+| **Asana** | - Provides tools to **assign tasks** to team members.<br>- Supports **due dates** and multiple views (list, board, calendar).<br>- Sends **notifications** and **reminders** for upcoming deadlines.<br>- Generates **performance reports**. | - Great for large teams and complex projects.<br>- May feel overwhelming for students due to too many features.<br>- Steeper learning curve for new users. |
+| **ClickUp** | - Offers multiple views: **List**, **Kanban**, **Gantt**, and **Dashboard**.<br>- Highly customizable: **fields**, **templates**, and **workflows**.<br>- Includes **task assignment**, **time tracking**, and **reporting**.<br>- Integrates with **Slack**, **Google Drive**, and **Zoom**. | - Powerful but can be confusing for new users.<br>- Too complex for simple coursework management. |
+| **Microsoft To Do** | - Create **personal task lists** and set **reminders**.<br>- Supports **list sharing** for collaboration.<br>- Integrates with **Microsoft 365** and **Outlook**. | - Lacks advanced project management features.<br>- Focused on **personal tasks**, not group projects. |
+| **Notion** | - Combines **task management**, **note-taking**, **tables**, and **databases**.<br>- Allows **custom pages** with blocks (text, image, list, table).<br>- Supports **sharing** and **real-time collaboration**. | - Highly flexible but hard for beginners.<br>- Requires time to learn, not ideal for quick student use. |
+
+### Observations and Opportunities
+
+- **Lack of Notification Features:** Many current apps do not provide automatic deadline alerts, causing students to miss submission dates.  
+- **Unnecessary Complexity:** Platforms like **Asana** and **ClickUp** offer too many features that students rarely need.  
+- **Lack of Student Focus:** Most existing apps are designed for business teams, not for student project management needs.  
+
+### Our Solution
+
+Our project management application for student coursework addresses these issues by:
+
+- Providing **automatic deadline notifications** to prevent missed submissions.  
+- Offering a **simple, intuitive interface** focused on essential student needs.  
+- Integrating **review and feedback** features to strengthen team collaboration.  
+
+With these improvements, our app provides a **simple, effective, and student-friendly** solution for managing large coursework projects.
+
 
 # 3. Business Canvas
 
-![BMC Diagram](https://drive.google.com/uc?id=17LOzmYDKaqZWk_mr3rKQy_BMU8KcuPTs)
-<p align="center">
-  <em>Picture: Bussiness Model Canvas</em>
-</p>
-Business Model Canvas illustrates the operational model of the Clone Jira application — a platform that helps students manage academic projects effectively, track deadlines, and collaborate with teammates in a visual and convenient way.
+- Present your Business Model Canvas clearly (use a diagram or table).
+
+- Highlight your unique value proposition compared to existing products.
 
 # 4. MVP Features
 ### Overview
@@ -30,8 +53,8 @@ These two feature capture the essence of a work management tool and provide user
 ### MVP Feature Details
 | **Feature** | **Description** | **Key Functions** | **User Value** | **Technical Considerations** |
 |--------------|-----------------|-------------------|----------------|------------------------------|
-| **Project Management** | Enables users to create, edit, and track projects and related tasks. | • Create new projects with name, description, and timeline.<br>• Add and assign tasks with priority and status (To Do / In Progress / In Reviewing / Done / Reject).<br>• View overall progress in Kanban or List view. | • Core structure of the system.<br>• Helps users organize and visualize work clearly.<br>• Fundamental for Jira-like functionality. | • Requires data modeling for projects, tasks, and statuses.<br>• UI/UX for Kanban and list views.<br>• Backend API integration for synchronization. |
-| **Deadline Notification** | Sends reminders before task or project deadlines. | • Customizable reminder time (e.g., 1 hour, 1 day, 3 days before due).<br>• Push notifications on mobile devices.<br>• Manage preferences in settings. | • Prevents missed deadlines.<br>• Personalizes experience and boosts productivity.<br>• Increases engagement via proactive alerts. | • Implement time-based triggers.<br>• Integrate with mobile notification APIs.<br>• Store user preferences for flexible reminders. |
+| **Project Management** | Enables users to create, edit, and track projects and related tasks. | - Create new projects with name, description, and timeline.<br> - Add and assign tasks with priority and status (To Do / In Progress / In Reviewing / Done / Reject).<br> - View overall progress in Kanban or List view. | - Core structure of the system.<br> - Helps users organize and visualize work clearly.<br> - Fundamental for Jira-like functionality. | - Requires data modeling for projects, tasks, and statuses.<br> - UI/UX for Kanban and list views.<br> - Backend API integration for synchronization. |
+| **Deadline Notification** | Sends reminders before task or project deadlines. | - Customizable reminder time (e.g., 1 hour, 1 day, 3 days before due).<br> - Push notifications on mobile devices.<br> - Manage preferences in settings. | - Prevents missed deadlines.<br> - Personalizes experience and boosts productivity.<br> - Increases engagement via proactive alerts. | - Implement time-based triggers.<br> - Integrate with mobile notification APIs.<br> - Store user preferences for flexible reminders. |
 
 ### Impact–Effort Matrix
 ![Impact Effort Matrix](https://drive.google.com/uc?export=view&id=1m9upMokV-MXN2Hk5GUT9TeXUJjtJ-qYY)
